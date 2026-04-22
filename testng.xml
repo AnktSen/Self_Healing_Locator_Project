@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Self-Healing Locator Suite" verbose="2">
+    <test name="Self Healing Tests">
+        <classes>
+            <class name="tests.SelfHealingTest"/>
+        </classes>
+    </test>
+</suite>

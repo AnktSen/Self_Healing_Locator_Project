@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Self-Healing Locator Suite]" verbose="2">
+  <test thread-count="5" name="Self Healing Tests(failed)" verbose="2">
+    <classes>
+      <class name="tests.SelfHealingTest">
+        <methods>
+          <include name="testJsoupHealingTriggered"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- tests.SelfHealingTest -->
+    </classes>
+  </test> <!-- Self Healing Tests(failed) -->
+</suite> <!-- Failed suite [Self-Healing Locator Suite] -->
